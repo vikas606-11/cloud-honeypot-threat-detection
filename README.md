@@ -41,7 +41,10 @@ Establish a secure and isolated AWS environment to host a honeypot EC2 instance.
     <li>Launched an Ubuntu EC2 instance</li>
 </ul>
 
-<img src="screenshots/phase-1-infrastructure/" alt="Phase 1 Infrastructure Screenshots">
+<img src="screenshots/phase-1-infrastructure/ec2-launched.png" alt="Phase 1 Infrastructure Screenshots">
+<img src="screenshots/phase-1-infrastructure/security-groups.png" alt="Phase 1 Infrastructure Screenshots">
+<img src="screenshots/phase-1-infrastructure/subnet-created.png" alt="Phase 1 Infrastructure Screenshots">
+<img src="screenshots/phase-1-infrastructure/vpc-created.png" alt="Phase 1 Infrastructure Screenshots">
 
 <h3>Outcome</h3>
 <p>
