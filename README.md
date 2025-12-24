@@ -41,6 +41,8 @@ Establish a secure and isolated AWS environment to host a honeypot EC2 instance.
     <li>Launched an Ubuntu EC2 instance</li>
 </ul>
 
+<img src="screenshots/phase-1-infrastructure/" alt="Phase 1 Infrastructure Screenshots">
+
 <h3>Outcome</h3>
 <p>
 A fully functional, internet-accessible AWS infrastructure was deployed for honeypot operations.
@@ -67,6 +69,8 @@ Configure the EC2 instance to act as a realistic honeypot and attract attackers.
     <li>Verified SSH authentication logging</li>
 </ul>
 
+<img src="screenshots/phase-2-honeypot/" alt="Phase 2 Honeypot Screenshots">
+
 <h3>Outcome</h3>
 <p>
 The EC2 instance now exposes SSH and HTTP services and behaves as a honeypot.
@@ -92,6 +96,8 @@ The EC2 instance now exposes SSH and HTTP services and behaves as a honeypot.
     <li>Sent logs to CloudWatch Logs</li>
     <li>Verified Flow Logs status as active</li>
 </ul>
+
+<img src="screenshots/phase-3-logging/" alt="Phase 3 Logging Screenshots">
 
 <h3>Outcome</h3>
 <p>
@@ -138,6 +144,8 @@ Connection closed by invalid user [preauth]
     </tr>
 </table>
 
+<img src="screenshots/phase-4-detection/" alt="Phase 4 Detection Screenshots">
+
 <h3>Outcome</h3>
 <p>
 Real attacker activity was detected and analyzed without using managed threat detection services.
@@ -161,6 +169,8 @@ Implement automated alerting to notify administrators when suspicious activity o
     <li>Configured CloudWatch alarm for high SSH activity</li>
     <li>Configured CloudWatch alarm for high inbound network traffic</li>
 </ul>
+
+<img src="screenshots/phase-5-alerting/" alt="Phase 5 Alerting Screenshots">
 
 <h3>Outcome</h3>
 <p>
@@ -186,6 +196,8 @@ Capture real attacker data and perform detailed threat analysis.
     <li>Performed WHOIS enrichment for attacker IPs</li>
     <li>Reviewed Apache logs for web-based attacks</li>
 </ul>
+
+<img src="screenshots/phase-6-analysis/" alt="Phase 6 Analysis Screenshots">
 
 <h3>Outcome</h3>
 <p>
