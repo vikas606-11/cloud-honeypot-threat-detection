@@ -2,7 +2,6 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <title>Cloud Honeypot Threat Detection System</title>
 </head>
 <body>
 
