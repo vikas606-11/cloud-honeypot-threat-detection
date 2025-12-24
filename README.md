@@ -72,8 +72,9 @@ Configure the EC2 instance to act as a realistic honeypot and attract attackers.
     <li>Verified SSH authentication logging</li>
 </ul>
 
-<img src="screenshots/phase-2-honeypot/" alt="Phase 2 Honeypot Screenshots">
-
+<img src="screenshots/phase-2-honeypot/apache-running.png" alt="Phase 2 Honeypot Screenshots">
+<img src="screenshots/phase-2-honeypot/fake-login.png" alt="Phase 2 Honeypot Screenshots">
+<img src="screenshots/phase-2-honeypot/ssh-connected.png" alt="Phase 2 Honeypot Screenshots">
 <h3>Outcome</h3>
 <p>
 The EC2 instance now exposes SSH and HTTP services and behaves as a honeypot.
@@ -100,7 +101,10 @@ The EC2 instance now exposes SSH and HTTP services and behaves as a honeypot.
     <li>Verified Flow Logs status as active</li>
 </ul>
 
-<img src="screenshots/phase-3-logging/" alt="Phase 3 Logging Screenshots">
+<img src="screenshots/phase-3-logging/cloudtrail-enabled.png" alt="Phase 3 Logging Screenshots">
+<img src="screenshots/phase-3-logging/cloudwatch-log-group.png" alt="Phase 3 Logging Screenshots">
+<img src="screenshots/phase-3-logging/vpc-flow logs.png" alt="Phase 3 Logging Screenshots">
+<img src="screenshots/phase-3-logging/vpc-flow-logs.png" alt="Phase 3 Logging Screenshots">
 
 <h3>Outcome</h3>
 <p>
@@ -147,7 +151,9 @@ Connection closed by invalid user [preauth]
     </tr>
 </table>
 
-<img src="screenshots/phase-4-detection/" alt="Phase 4 Detection Screenshots">
+<img src="screenshots/phase-4-detection/auth-log-attacks.png" alt="Phase 4 Detection Screenshots">
+<img src="screenshots/phase-4-detection/flow-log-traffic.png" alt="Phase 4 Detection Screenshots">
+<img src="screenshots/phase-4-detection/ssh-recon-evidence.png" alt="Phase 4 Detection Screenshots">
 
 <h3>Outcome</h3>
 <p>
@@ -173,7 +179,12 @@ Implement automated alerting to notify administrators when suspicious activity o
     <li>Configured CloudWatch alarm for high inbound network traffic</li>
 </ul>
 
-<img src="screenshots/phase-5-alerting/" alt="Phase 5 Alerting Screenshots">
+<img src="screenshots/phase-5-alerting/cloudwatch-alarm.png" alt="Phase 5 Alerting Screenshots">
+<img src="screenshots/phase-5-alerting/cloudwatch-alarm1.png" alt="Phase 5 Alerting Screenshots">
+<img src="screenshots/phase-5-alerting/cloudwatch-alarm2.png" alt="Phase 5 Alerting Screenshots">
+<img src="screenshots/phase-5-alerting/cloudwatch-alarm3.png" alt="Phase 5 Alerting Screenshots">
+<img src="screenshots/phase-5-alerting/email-alerts.png" alt="Phase 5 Alerting Screenshots">
+<img src="screenshots/phase-5-alerting/sns-topic.png" alt="Phase 5 Alerting Screenshots">
 
 <h3>Outcome</h3>
 <p>
@@ -200,7 +211,8 @@ Capture real attacker data and perform detailed threat analysis.
     <li>Reviewed Apache logs for web-based attacks</li>
 </ul>
 
-<img src="screenshots/phase-6-analysis/" alt="Phase 6 Analysis Screenshots">
+<img src="screenshots/phase-6-analysis/baseline-monitoring-no-attacks.png" alt="Phase 6 Analysis Screenshots">
+
 
 <h3>Outcome</h3>
 <p>
